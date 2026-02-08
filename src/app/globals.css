@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Minimal, data-science aesthetic.
+ * No heavy gradients or flashy animations — clarity and readability first.
+ */
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-white text-neutral-800 antialiased;
+  }
+}
+
+@layer components {
+  /* Reusable section container: consistent max-width and vertical rhythm */
+  .section-container {
+    @apply mx-auto max-w-4xl px-6 py-16 md:py-24;
+  }
+}
